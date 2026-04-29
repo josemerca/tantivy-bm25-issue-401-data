@@ -1,0 +1,11 @@
+# WANDS data is downloaded on demand by ./download_wands.sh — not checked in.
+wands_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
